@@ -7,3 +7,7 @@ stages:
     cmd: python src/preprocess_to_staging.py --bucket_raw raw
     deps:
     - src/preprocess_to_staging.py
+  curated:
+    cmd: python src/staging_to_curated.py
+    deps:
+    - src/staging_to_curated.py
