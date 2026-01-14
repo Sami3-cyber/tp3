@@ -1,0 +1,7 @@
+pandas
+boto3
+datasets
+mysql-connector-python
+pymongo
+transformers
+torch
